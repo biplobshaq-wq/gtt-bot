@@ -1410,7 +1410,7 @@
     "Manchester City",
     "Arsenal"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401878753.jpg"
   },
   "401879226": {
@@ -1431,6 +1431,25 @@
    ],
    "final": true,
    "image": "img/euro-401879226.jpg"
+  },
+  "401879217": {
+   "format": "euro_daily",
+   "post": "7404682678893558669",
+   "url": "https://gametimetonight.blogspot.com/2026/11/manchester-united-vs-newcastle-united.html",
+   "date": "2026-11-29",
+   "kickoff": "2026-12-02T20:15:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Manchester United vs Newcastle United: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Manchester United",
+    "Newcastle United"
+   ],
+   "final": false,
+   "image": "img/euro-401879217.jpg"
   }
  },
  "daily": {
@@ -1472,6 +1491,7 @@
   "2026-11-25": "401915378",
   "2026-11-26": "401915521",
   "2026-11-27": "401878753",
-  "2026-11-28": "401879226"
+  "2026-11-28": "401879226",
+  "2026-11-29": "401879217"
  }
 }
