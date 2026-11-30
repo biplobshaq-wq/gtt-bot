@@ -1450,6 +1450,25 @@
    ],
    "final": false,
    "image": "img/euro-401879217.jpg"
+  },
+  "401882700": {
+   "format": "euro_daily",
+   "post": "1693400794393326243",
+   "url": "https://gametimetonight.blogspot.com/2026/11/atletico-madrid-vs-barcelona-us-time-tv.html",
+   "date": "2026-11-30",
+   "kickoff": "2026-12-02T20:30:00+00:00",
+   "api_league": "soccer/esp.1",
+   "league": "Spanish LaLiga",
+   "title": "Atlético Madrid vs Barcelona: US Time & TV",
+   "labels": [
+    "Spanish LaLiga",
+    "European Football",
+    "Preview",
+    "Atlético Madrid",
+    "Barcelona"
+   ],
+   "final": false,
+   "image": "img/euro-401882700.jpg"
   }
  },
  "daily": {
@@ -1492,6 +1511,7 @@
   "2026-11-26": "401915521",
   "2026-11-27": "401878753",
   "2026-11-28": "401879226",
-  "2026-11-29": "401879217"
+  "2026-11-29": "401879217",
+  "2026-11-30": "401882700"
  }
 }
