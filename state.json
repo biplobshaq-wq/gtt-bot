@@ -1488,6 +1488,25 @@
    ],
    "final": false,
    "image": "img/euro-401879219.jpg"
+  },
+  "401879213": {
+   "format": "euro_daily",
+   "post": "6473060610393202830",
+   "url": "https://gametimetonight.blogspot.com/2026/12/liverpool-vs-chelsea-us-time-tv.html",
+   "date": "2026-12-02",
+   "kickoff": "2026-12-05T12:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Liverpool vs Chelsea: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Liverpool",
+    "Chelsea"
+   ],
+   "final": false,
+   "image": "img/euro-401879213.jpg"
   }
  },
  "daily": {
@@ -1532,6 +1551,7 @@
   "2026-11-28": "401879226",
   "2026-11-29": "401879217",
   "2026-11-30": "401882700",
-  "2026-12-01": "401879219"
+  "2026-12-01": "401879219",
+  "2026-12-02": "401879213"
  }
 }
