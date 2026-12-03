@@ -1448,7 +1448,7 @@
     "Manchester United",
     "Newcastle United"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879217.jpg"
   },
   "401882700": {
@@ -1467,7 +1467,7 @@
     "Atlético Madrid",
     "Barcelona"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401882700.jpg"
   },
   "401879219": {
