@@ -1507,6 +1507,25 @@
    ],
    "final": false,
    "image": "img/euro-401879213.jpg"
+  },
+  "401879209": {
+   "format": "euro_daily",
+   "post": "188736082521368352",
+   "url": "https://gametimetonight.blogspot.com/2026/12/arsenal-vs-tottenham-hotspur-us-time-tv.html",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Arsenal vs Tottenham Hotspur: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Arsenal",
+    "Tottenham Hotspur"
+   ],
+   "final": false,
+   "image": "img/euro-401879209.jpg"
   }
  },
  "daily": {
@@ -1552,6 +1571,7 @@
   "2026-11-29": "401879217",
   "2026-11-30": "401882700",
   "2026-12-01": "401879219",
-  "2026-12-02": "401879213"
+  "2026-12-02": "401879213",
+  "2026-12-03": "401879209"
  }
 }
