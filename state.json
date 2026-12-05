@@ -1545,6 +1545,25 @@
    ],
    "final": false,
    "image": "img/euro-401879214.jpg"
+  },
+  "401915285": {
+   "format": "euro_daily",
+   "post": "3068137577147768989",
+   "url": "https://gametimetonight.blogspot.com/2026/12/manchester-city-vs-barcelona-us-time-tv.html",
+   "date": "2026-12-05",
+   "kickoff": "2026-12-08T20:00:00+00:00",
+   "api_league": "soccer/uefa.champions",
+   "league": "UEFA Champions League",
+   "title": "Manchester City vs Barcelona: US Time & TV",
+   "labels": [
+    "UEFA Champions League",
+    "European Football",
+    "Preview",
+    "Manchester City",
+    "Barcelona"
+   ],
+   "final": false,
+   "image": "img/euro-401915285.jpg"
   }
  },
  "daily": {
@@ -1592,6 +1611,7 @@
   "2026-12-01": "401879219",
   "2026-12-02": "401879213",
   "2026-12-03": "401879209",
-  "2026-12-04": "401879214"
+  "2026-12-04": "401879214",
+  "2026-12-05": "401915285"
  }
 }
