@@ -1564,6 +1564,25 @@
    ],
    "final": false,
    "image": "img/euro-401915285.jpg"
+  },
+  "401915367": {
+   "format": "euro_daily",
+   "post": "2260581735314527192",
+   "url": "https://gametimetonight.blogspot.com/2026/12/real-madrid-vs-arsenal-us-time-tv.html",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "api_league": "soccer/uefa.champions",
+   "league": "UEFA Champions League",
+   "title": "Real Madrid vs Arsenal: US Time & TV",
+   "labels": [
+    "UEFA Champions League",
+    "European Football",
+    "Preview",
+    "Real Madrid",
+    "Arsenal"
+   ],
+   "final": false,
+   "image": "img/euro-401915367.jpg"
   }
  },
  "daily": {
@@ -1612,6 +1631,7 @@
   "2026-12-02": "401879213",
   "2026-12-03": "401879209",
   "2026-12-04": "401879214",
-  "2026-12-05": "401915285"
+  "2026-12-05": "401915285",
+  "2026-12-06": "401915367"
  }
 }
