@@ -1583,6 +1583,25 @@
    ],
    "final": false,
    "image": "img/euro-401915367.jpg"
+  },
+  "401915369": {
+   "format": "euro_daily",
+   "post": "9098137475303635451",
+   "url": "https://gametimetonight.blogspot.com/2026/12/fc-porto-vs-liverpool-us-time-tv.html",
+   "date": "2026-12-07",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "api_league": "soccer/uefa.champions",
+   "league": "UEFA Champions League",
+   "title": "FC Porto vs Liverpool: US Time & TV",
+   "labels": [
+    "UEFA Champions League",
+    "European Football",
+    "Preview",
+    "FC Porto",
+    "Liverpool"
+   ],
+   "final": false,
+   "image": "img/euro-401915369.jpg"
   }
  },
  "daily": {
@@ -1632,6 +1651,7 @@
   "2026-12-03": "401879209",
   "2026-12-04": "401879214",
   "2026-12-05": "401915285",
-  "2026-12-06": "401915367"
+  "2026-12-06": "401915367",
+  "2026-12-07": "401915369"
  }
 }
