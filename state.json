@@ -1602,6 +1602,25 @@
    ],
    "final": false,
    "image": "img/euro-401915369.jpg"
+  },
+  "401915368": {
+   "format": "euro_daily",
+   "post": "5496280673964255285",
+   "url": "https://gametimetonight.blogspot.com/2026/12/internazionale-vs-borussia-dortmund-us.html",
+   "date": "2026-12-08",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "api_league": "soccer/uefa.champions",
+   "league": "UEFA Champions League",
+   "title": "Internazionale vs Borussia Dortmund: US Time & TV",
+   "labels": [
+    "UEFA Champions League",
+    "European Football",
+    "Preview",
+    "Internazionale",
+    "Borussia Dortmund"
+   ],
+   "final": false,
+   "image": "img/euro-401915368.jpg"
   }
  },
  "daily": {
@@ -1652,6 +1671,7 @@
   "2026-12-04": "401879214",
   "2026-12-05": "401915285",
   "2026-12-06": "401915367",
-  "2026-12-07": "401915369"
+  "2026-12-07": "401915369",
+  "2026-12-08": "401915368"
  }
 }
