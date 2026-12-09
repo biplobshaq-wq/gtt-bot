@@ -1562,7 +1562,7 @@
     "Manchester City",
     "Barcelona"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915285.jpg"
   },
   "401915367": {
@@ -1621,6 +1621,25 @@
    ],
    "final": false,
    "image": "img/euro-401915368.jpg"
+  },
+  "401915366": {
+   "format": "euro_daily",
+   "post": "4840087453013878306",
+   "url": "https://gametimetonight.blogspot.com/2026/12/atletico-madrid-vs-psv-eindhoven-us.html",
+   "date": "2026-12-09",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "api_league": "soccer/uefa.champions",
+   "league": "UEFA Champions League",
+   "title": "Atlético Madrid vs PSV Eindhoven: US Time & TV",
+   "labels": [
+    "UEFA Champions League",
+    "European Football",
+    "Preview",
+    "Atlético Madrid",
+    "PSV Eindhoven"
+   ],
+   "final": false,
+   "image": "img/euro-401915366.jpg"
   }
  },
  "daily": {
@@ -1672,6 +1691,7 @@
   "2026-12-05": "401915285",
   "2026-12-06": "401915367",
   "2026-12-07": "401915369",
-  "2026-12-08": "401915368"
+  "2026-12-08": "401915368",
+  "2026-12-09": "401915366"
  }
 }
