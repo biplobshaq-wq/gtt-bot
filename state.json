@@ -1581,7 +1581,7 @@
     "Real Madrid",
     "Arsenal"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915367.jpg"
   },
   "401915369": {
@@ -1600,7 +1600,7 @@
     "FC Porto",
     "Liverpool"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915369.jpg"
   },
   "401915368": {
@@ -1640,6 +1640,25 @@
    ],
    "final": false,
    "image": "img/euro-401915366.jpg"
+  },
+  "401915499": {
+   "format": "euro_daily",
+   "post": "6576515303073989944",
+   "url": "https://gametimetonight.blogspot.com/2026/12/juventus-vs-hapoel-beer-us-time-tv.html",
+   "date": "2026-12-10",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "api_league": "soccer/uefa.europa",
+   "league": "UEFA Europa League",
+   "title": "Juventus vs Hapoel Be'er: US Time & TV",
+   "labels": [
+    "UEFA Europa League",
+    "European Football",
+    "Preview",
+    "Juventus",
+    "Hapoel Be'er"
+   ],
+   "final": false,
+   "image": "img/euro-401915499.jpg"
   }
  },
  "daily": {
@@ -1692,6 +1711,7 @@
   "2026-12-06": "401915367",
   "2026-12-07": "401915369",
   "2026-12-08": "401915368",
-  "2026-12-09": "401915366"
+  "2026-12-09": "401915366",
+  "2026-12-10": "401915499"
  }
 }
