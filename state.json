@@ -1619,7 +1619,7 @@
     "Internazionale",
     "Borussia Dortmund"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915368.jpg"
   },
   "401915366": {
@@ -1638,7 +1638,7 @@
     "Atlético Madrid",
     "PSV Eindhoven"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915366.jpg"
   },
   "401915499": {
