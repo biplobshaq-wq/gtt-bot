@@ -1657,8 +1657,27 @@
     "Juventus",
     "Hapoel Be'er"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401915499.jpg"
+  },
+  "401878742": {
+   "format": "euro_daily",
+   "post": "4947257905929079991",
+   "url": "https://gametimetonight.blogspot.com/2026/12/chelsea-vs-manchester-city-us-time-tv.html",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-12T17:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Chelsea vs Manchester City: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Chelsea",
+    "Manchester City"
+   ],
+   "final": false,
+   "image": "img/euro-401878742.jpg"
   }
  },
  "daily": {
@@ -1712,6 +1731,7 @@
   "2026-12-07": "401915369",
   "2026-12-08": "401915368",
   "2026-12-09": "401915366",
-  "2026-12-10": "401915499"
+  "2026-12-10": "401915499",
+  "2026-12-11": "401878742"
  }
 }
