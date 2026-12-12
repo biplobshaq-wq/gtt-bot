@@ -1678,6 +1678,25 @@
    ],
    "final": false,
    "image": "img/euro-401878742.jpg"
+  },
+  "401878743": {
+   "format": "euro_daily",
+   "post": "8118876012717773724",
+   "url": "https://gametimetonight.blogspot.com/2026/12/leeds-united-vs-liverpool-us-time-tv.html",
+   "date": "2026-12-12",
+   "kickoff": "2026-12-12T15:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Leeds United vs Liverpool: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Leeds United",
+    "Liverpool"
+   ],
+   "final": false,
+   "image": "img/euro-401878743.jpg"
   }
  },
  "daily": {
@@ -1732,6 +1751,7 @@
   "2026-12-08": "401915368",
   "2026-12-09": "401915366",
   "2026-12-10": "401915499",
-  "2026-12-11": "401878742"
+  "2026-12-11": "401878742",
+  "2026-12-12": "401878743"
  }
 }
