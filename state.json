@@ -1697,6 +1697,25 @@
    ],
    "final": true,
    "image": "img/euro-401878743.jpg"
+  },
+  "401879205": {
+   "format": "euro_daily",
+   "post": "3062766663615937139",
+   "url": "https://gametimetonight.blogspot.com/2026/12/tottenham-hotspur-vs-hull-city-us-time.html",
+   "date": "2026-12-13",
+   "kickoff": "2026-12-14T20:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Tottenham Hotspur vs Hull City: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Tottenham Hotspur",
+    "Hull City"
+   ],
+   "final": false,
+   "image": "img/euro-401879205.jpg"
   }
  },
  "daily": {
@@ -1752,6 +1771,7 @@
   "2026-12-09": "401915366",
   "2026-12-10": "401915499",
   "2026-12-11": "401878742",
-  "2026-12-12": "401878743"
+  "2026-12-12": "401878743",
+  "2026-12-13": "401879205"
  }
 }
