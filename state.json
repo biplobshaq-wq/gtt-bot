@@ -1676,7 +1676,7 @@
     "Chelsea",
     "Manchester City"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401878742.jpg"
   },
   "401878743": {
@@ -1695,7 +1695,7 @@
     "Leeds United",
     "Liverpool"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401878743.jpg"
   }
  },
