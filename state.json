@@ -1716,6 +1716,25 @@
    ],
    "final": false,
    "image": "img/euro-401879205.jpg"
+  },
+  "401874783": {
+   "format": "euro_daily",
+   "post": "3759031790988459643",
+   "url": "https://gametimetonight.blogspot.com/2026/12/monza-vs-juventus-us-time-tv.html",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T19:45:00+00:00",
+   "api_league": "soccer/ita.1",
+   "league": "Italian Serie A",
+   "title": "Monza vs Juventus: US Time & TV",
+   "labels": [
+    "Italian Serie A",
+    "European Football",
+    "Preview",
+    "Monza",
+    "Juventus"
+   ],
+   "final": false,
+   "image": "img/euro-401874783.jpg"
   }
  },
  "daily": {
@@ -1772,6 +1791,7 @@
   "2026-12-10": "401915499",
   "2026-12-11": "401878742",
   "2026-12-12": "401878743",
-  "2026-12-13": "401879205"
+  "2026-12-13": "401879205",
+  "2026-12-14": "401874783"
  }
 }
