@@ -1735,6 +1735,25 @@
    ],
    "final": true,
    "image": "img/euro-401874783.jpg"
+  },
+  "401879200": {
+   "format": "euro_daily",
+   "post": "8859910917207680130",
+   "url": "https://gametimetonight.blogspot.com/2026/12/tottenham-hotspur-vs-liverpool-us-time.html",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-19T17:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Tottenham Hotspur vs Liverpool: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Tottenham Hotspur",
+    "Liverpool"
+   ],
+   "final": false,
+   "image": "img/euro-401879200.jpg"
   }
  },
  "daily": {
@@ -1792,6 +1811,7 @@
   "2026-12-11": "401878742",
   "2026-12-12": "401878743",
   "2026-12-13": "401879205",
-  "2026-12-14": "401874783"
+  "2026-12-14": "401874783",
+  "2026-12-15": "401879200"
  }
 }
