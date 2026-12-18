@@ -1792,6 +1792,25 @@
    ],
    "final": false,
    "image": "img/euro-401879204.jpg"
+  },
+  "401874813": {
+   "format": "euro_daily",
+   "post": "6935012773188775914",
+   "url": "https://gametimetonight.blogspot.com/2026/12/juventus-vs-as-roma-us-time-tv.html",
+   "date": "2026-12-18",
+   "kickoff": "2026-12-19T19:45:00+00:00",
+   "api_league": "soccer/ita.1",
+   "league": "Italian Serie A",
+   "title": "Juventus vs AS Roma: US Time & TV",
+   "labels": [
+    "Italian Serie A",
+    "European Football",
+    "Preview",
+    "Juventus",
+    "AS Roma"
+   ],
+   "final": false,
+   "image": "img/euro-401874813.jpg"
   }
  },
  "daily": {
@@ -1852,6 +1871,7 @@
   "2026-12-14": "401874783",
   "2026-12-15": "401879200",
   "2026-12-16": "401879199",
-  "2026-12-17": "401879204"
+  "2026-12-17": "401879204",
+  "2026-12-18": "401874813"
  }
 }
