@@ -1752,7 +1752,7 @@
     "Tottenham Hotspur",
     "Liverpool"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879200.jpg"
   },
   "401879199": {
@@ -1771,7 +1771,7 @@
     "Hull City",
     "Manchester City"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879199.jpg"
   },
   "401879204": {
