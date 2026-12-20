@@ -1830,6 +1830,25 @@
    ],
    "final": true,
    "image": "img/euro-401879203.jpg"
+  },
+  "401879202": {
+   "format": "euro_daily",
+   "post": "5502434989993725668",
+   "url": "https://gametimetonight.blogspot.com/2026/12/aston-villa-vs-chelsea-us-time-tv.html",
+   "date": "2026-12-20",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Aston Villa vs Chelsea: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Aston Villa",
+    "Chelsea"
+   ],
+   "final": false,
+   "image": "img/euro-401879202.jpg"
   }
  },
  "daily": {
@@ -1892,6 +1911,7 @@
   "2026-12-16": "401879199",
   "2026-12-17": "401879204",
   "2026-12-18": "401874813",
-  "2026-12-19": "401879203"
+  "2026-12-19": "401879203",
+  "2026-12-20": "401879202"
  }
 }
