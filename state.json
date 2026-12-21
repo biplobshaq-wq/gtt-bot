@@ -1847,7 +1847,7 @@
     "Aston Villa",
     "Chelsea"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879202.jpg"
   },
   "401882765": {
@@ -1866,7 +1866,7 @@
     "Real Betis",
     "Athletic Club"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401882765.jpg"
   }
  },
