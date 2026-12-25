@@ -1925,6 +1925,25 @@
    ],
    "final": false,
    "image": "img/euro-401879195.jpg"
+  },
+  "401878735": {
+   "format": "euro_daily",
+   "post": "4321684864787868577",
+   "url": "https://gametimetonight.blogspot.com/2026/12/arsenal-vs-crystal-palace-us-time-tv.html",
+   "date": "2026-12-25",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Arsenal vs Crystal Palace: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Arsenal",
+    "Crystal Palace"
+   ],
+   "final": false,
+   "image": "img/euro-401878735.jpg"
   }
  },
  "daily": {
@@ -1992,6 +2011,7 @@
   "2026-12-21": "401882765",
   "2026-12-22": "401878733",
   "2026-12-23": "401878732",
-  "2026-12-24": "401879195"
+  "2026-12-24": "401879195",
+  "2026-12-25": "401878735"
  }
 }
