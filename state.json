@@ -1885,7 +1885,7 @@
     "Liverpool",
     "Hull City"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401878733.jpg"
   },
   "401878732": {
@@ -1961,7 +1961,7 @@
     "AFC Bournemouth",
     "Tottenham Hotspur"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401878731.jpg"
   }
  },
