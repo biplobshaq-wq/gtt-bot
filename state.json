@@ -1944,6 +1944,25 @@
    ],
    "final": false,
    "image": "img/euro-401878735.jpg"
+  },
+  "401878731": {
+   "format": "euro_daily",
+   "post": "1914151516617791620",
+   "url": "https://gametimetonight.blogspot.com/2026/12/afc-bournemouth-vs-tottenham-hotspur-us.html",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "AFC Bournemouth vs Tottenham Hotspur: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "AFC Bournemouth",
+    "Tottenham Hotspur"
+   ],
+   "final": false,
+   "image": "img/euro-401878731.jpg"
   }
  },
  "daily": {
@@ -2012,6 +2031,7 @@
   "2026-12-22": "401878733",
   "2026-12-23": "401878732",
   "2026-12-24": "401879195",
-  "2026-12-25": "401878735"
+  "2026-12-25": "401878735",
+  "2026-12-26": "401878731"
  }
 }
