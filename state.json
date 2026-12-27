@@ -1923,7 +1923,7 @@
     "Nottingham Forest",
     "Manchester United"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879195.jpg"
   },
   "401878735": {
@@ -1963,6 +1963,25 @@
    ],
    "final": true,
    "image": "img/euro-401878731.jpg"
+  },
+  "401879192": {
+   "format": "euro_daily",
+   "post": "8895430917218303392",
+   "url": "https://gametimetonight.blogspot.com/2026/12/manchester-city-vs-everton-us-time-tv.html",
+   "date": "2026-12-27",
+   "kickoff": "2026-12-29T20:15:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Manchester City vs Everton: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Manchester City",
+    "Everton"
+   ],
+   "final": false,
+   "image": "img/euro-401879192.jpg"
   }
  },
  "daily": {
@@ -2032,6 +2051,7 @@
   "2026-12-23": "401878732",
   "2026-12-24": "401879195",
   "2026-12-25": "401878735",
-  "2026-12-26": "401878731"
+  "2026-12-26": "401878731",
+  "2026-12-27": "401879192"
  }
 }
