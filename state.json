@@ -1982,6 +1982,25 @@
    ],
    "final": false,
    "image": "img/euro-401879192.jpg"
+  },
+  "401879194": {
+   "format": "euro_daily",
+   "post": "6283553243375407351",
+   "url": "https://gametimetonight.blogspot.com/2026/12/liverpool-vs-aston-villa-us-time-tv.html",
+   "date": "2026-12-28",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Liverpool vs Aston Villa: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Liverpool",
+    "Aston Villa"
+   ],
+   "final": false,
+   "image": "img/euro-401879194.jpg"
   }
  },
  "daily": {
@@ -2052,6 +2071,7 @@
   "2026-12-24": "401879195",
   "2026-12-25": "401878735",
   "2026-12-26": "401878731",
-  "2026-12-27": "401879192"
+  "2026-12-27": "401879192",
+  "2026-12-28": "401879194"
  }
 }
