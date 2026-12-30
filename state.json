@@ -2020,6 +2020,25 @@
    ],
    "final": false,
    "image": "img/euro-401879191.jpg"
+  },
+  "401879180": {
+   "format": "euro_daily",
+   "post": "575173747718034764",
+   "url": "https://gametimetonight.blogspot.com/2026/12/tottenham-hotspur-vs-manchester-city-us.html",
+   "date": "2026-12-30",
+   "kickoff": "2027-01-03T16:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Tottenham Hotspur vs Manchester City: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Tottenham Hotspur",
+    "Manchester City"
+   ],
+   "final": false,
+   "image": "img/euro-401879180.jpg"
   }
  },
  "daily": {
@@ -2092,6 +2111,7 @@
   "2026-12-26": "401878731",
   "2026-12-27": "401879192",
   "2026-12-28": "401879194",
-  "2026-12-29": "401879191"
+  "2026-12-29": "401879191",
+  "2026-12-30": "401879180"
  }
 }
