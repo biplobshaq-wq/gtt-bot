@@ -2039,6 +2039,25 @@
    ],
    "final": false,
    "image": "img/euro-401879180.jpg"
+  },
+  "401879183": {
+   "format": "euro_daily",
+   "post": "2745326350610073695",
+   "url": "https://gametimetonight.blogspot.com/2026/12/newcastle-united-vs-chelsea-us-time-tv.html",
+   "date": "2026-12-31",
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Newcastle United vs Chelsea: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Newcastle United",
+    "Chelsea"
+   ],
+   "final": false,
+   "image": "img/euro-401879183.jpg"
   }
  },
  "daily": {
@@ -2112,6 +2131,7 @@
   "2026-12-27": "401879192",
   "2026-12-28": "401879194",
   "2026-12-29": "401879191",
-  "2026-12-30": "401879180"
+  "2026-12-30": "401879180",
+  "2026-12-31": "401879183"
  }
 }
