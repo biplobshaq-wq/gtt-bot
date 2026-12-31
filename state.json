@@ -1999,7 +1999,7 @@
     "Liverpool",
     "Aston Villa"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879194.jpg"
   },
   "401879191": {
@@ -2018,7 +2018,7 @@
     "Arsenal",
     "Fulham"
    ],
-   "final": false,
+   "final": true,
    "image": "img/euro-401879191.jpg"
   },
   "401879180": {
