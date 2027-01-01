@@ -2058,6 +2058,25 @@
    ],
    "final": false,
    "image": "img/euro-401879183.jpg"
+  },
+  "401878728": {
+   "format": "euro_daily",
+   "post": "6545772201454856057",
+   "url": "https://gametimetonight.blogspot.com/2027/01/manchester-united-vs-brighton-hove.html",
+   "date": "2027-01-01",
+   "kickoff": "2027-01-02T12:30:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Manchester United vs Brighton & Hove Albion: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Manchester United",
+    "Brighton & Hove Albion"
+   ],
+   "final": false,
+   "image": "img/euro-401878728.jpg"
   }
  },
  "daily": {
@@ -2132,6 +2151,7 @@
   "2026-12-28": "401879194",
   "2026-12-29": "401879191",
   "2026-12-30": "401879180",
-  "2026-12-31": "401879183"
+  "2026-12-31": "401879183",
+  "2027-01-01": "401878728"
  }
 }
