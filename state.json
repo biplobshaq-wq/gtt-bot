@@ -2077,6 +2077,25 @@
    ],
    "final": false,
    "image": "img/euro-401878728.jpg"
+  },
+  "401879181": {
+   "format": "euro_daily",
+   "post": "6835555914797029507",
+   "url": "https://gametimetonight.blogspot.com/2027/01/coventry-city-vs-liverpool-us-time-tv.html",
+   "date": "2027-01-02",
+   "kickoff": "2027-01-02T15:00:00+00:00",
+   "api_league": "soccer/eng.1",
+   "league": "English Premier League",
+   "title": "Coventry City vs Liverpool: US Time & TV",
+   "labels": [
+    "English Premier League",
+    "European Football",
+    "Preview",
+    "Coventry City",
+    "Liverpool"
+   ],
+   "final": false,
+   "image": "img/euro-401879181.jpg"
   }
  },
  "daily": {
@@ -2152,6 +2171,7 @@
   "2026-12-29": "401879191",
   "2026-12-30": "401879180",
   "2026-12-31": "401879183",
-  "2027-01-01": "401878728"
+  "2027-01-01": "401878728",
+  "2027-01-02": "401879181"
  }
 }
